@@ -1,14 +1,14 @@
 using System.Collections.ObjectModel;
 using AlienDB.Models;
 
-namespace AlienDB.ViewModels;
+namespace AlienDB.Data;
 
 
-public class FilmyAlienViewModel
+public class FilmyAlienData
 {
     public ObservableCollection<FilmyAlienModel> Movies { get; set; }
 
-    public FilmyAlienViewModel()
+    public FilmyAlienData()
     {
         Movies = new ObservableCollection<FilmyAlienModel>
         {

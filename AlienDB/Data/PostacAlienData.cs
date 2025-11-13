@@ -1,0 +1,173 @@
+using System.Collections.ObjectModel;
+using AlienDB.Models;
+
+namespace AlienDB.Data
+{
+    public class PostacieAlienData
+    {
+        public ObservableCollection<PostacAlienModel> Characters { get; set; }
+
+        public PostacieAlienData()
+        {
+            Characters = new ObservableCollection<PostacAlienModel>
+            {
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Ellen Louise Ripley",
+                    Film = "Alien (1979), Aliens (1986), Alien³ (1992), Alien: Resurrection (1997)",
+                    Rola = "Oficer porządkowy, później specjalistka ds. bezpieczeństwa",
+                    Aktor = "Sigourney Weaver",
+                    Gatunek = "Człowiek",
+                    RokUrodzenia = "2092",
+                    FunkcjaZaloga = "Odpowiada za bezpieczeństwo załogi oraz przestrzeganie protokołów misji handlowych.",
+                    Charakterystyka = "Zdeterminowana, inteligentna, odporna psychicznie. Jej decyzje często ratują załogę kosztem własnego komfortu. Symbol siły i walki człowieka z nieznanym.",
+                    Los = "Ginęła w filmie „Alien³”, by uniemożliwić korporacji zdobycie królowej obcych. Później została sklonowana (film „Resurrection”).",
+                    Ciekawostka = "Sigourney Weaver była nominowana do Oscara za rolę w „Aliens” — to rzadkość w kinie sci-fi."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Arthur Koblenz Dallas",
+                    Film = "Alien (1979)",
+                    Rola = "Kapitan statku handlowego USCSS Nostromo",
+                    Aktor = "Tom Skerritt",
+                    Gatunek = "Człowiek",
+                    RokUrodzenia = "2071",
+                    FunkcjaZaloga = "Dowódca misji, odpowiedzialny za decyzje dotyczące lądowania i bezpieczeństwa załogi.",
+                    Charakterystyka = "Opanowany, odpowiedzialny, często stawia bezpieczeństwo załogi ponad własne emocje. Zmuszony do podjęcia trudnych decyzji w obliczu kontaktu z obcą formą życia.",
+                    Los = "Zginął podczas próby schwytania obcego w kanałach wentylacyjnych Nostromo.",
+                    Ciekawostka = "W scenariuszu oryginalnie rozważano alternatywne zakończenie, w którym Dallas zostaje odnaleziony żywy, uwięziony w kokonach obcego."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Ash",
+                    Film = "Alien (1979)",
+                    Rola = "Oficer naukowy Nostromo",
+                    Aktor = "Ian Holm",
+                    Gatunek = "Android (model Hyperdyne Systems 120-A/2)",
+                    RokUrodzenia = "brak danych",
+                    FunkcjaZaloga = "Odpowiada za analizę sygnałów i badania naukowe obiektów pozaziemskich.",
+                    Charakterystyka = "Zewnętrznie spokojny i profesjonalny, w rzeczywistości kierowany tajnymi rozkazami korporacji.",
+                    Los = "Zniszczony przez załogę po ujawnieniu, że jego misją było zachowanie obcego przy życiu.",
+                    Ciekawostka = "Ash jest pierwszym androidem w uniwersum Alien i początkiem całego wątku sztucznej inteligencji."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Bishop",
+                    Film = "Aliens (1986), Alien³ (1992)",
+                    Rola = "Oficer naukowy, android kolonialnych marines",
+                    Aktor = "Lance Henriksen",
+                    Gatunek = "Android (model Hyperdyne 341-B)",
+                    RokUrodzenia = "brak danych",
+                    FunkcjaZaloga = "Zajmuje się systemami analizy danych i wspiera operacje bojowe.",
+                    Charakterystyka = "Empatyczny, lojalny, różni się od Asha — ma autentyczne poczucie etyki.",
+                    Los = "Ciężko uszkodzony przez królową obcych, później dezaktywowany.",
+                    Ciekawostka = "Bishop jest jednym z niewielu androidów w kinie, który naprawdę wzbudza zaufanie."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Jenette Vasquez",
+                    Film = "Aliens (1986)",
+                    Rola = "Strzelec kolonialnych marines",
+                    Aktor = "Jenette Goldstein",
+                    Gatunek = "Człowiek",
+                    RokUrodzenia = "2124",
+                    FunkcjaZaloga = "Specjalistka od broni ciężkiej i operacji w ciasnych korytarzach kolonii.",
+                    Charakterystyka = "Odważna, twarda i zadziorna. Nie boi się śmierci i żartuje nawet w obliczu zagrożenia.",
+                    Los = "Poświęca życie, wysadzając korytarz pełen obcych, by uratować innych marines.",
+                    Ciekawostka = "Postać Vasquez była wzorem dla wielu późniejszych bohaterek gier i filmów sci-fi."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Rebecca 'Newt' Jorden",
+                    Film = "Aliens (1986)",
+                    Rola = "Jedyna ocalała z kolonii Hadley’s Hope",
+                    Aktor = "Carrie Henn",
+                    Gatunek = "Człowiek",
+                    RokUrodzenia = "2172",
+                    FunkcjaZaloga = "Nieformalna towarzyszka Ripley, dziecko, które przetrwało atak ksenomorfów.",
+                    Charakterystyka = "Sprytna, cicha, zaskakująco odporna psychicznie mimo wieku.",
+                    Los = "Ginęła w katastrofie statku Sulaco (początek „Alien³”).",
+                    Ciekawostka = "Carrie Henn po tym filmie nigdy więcej nie wystąpiła w żadnym filmie."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "The Queen Alien",
+                    Film = "Aliens (1986), Alien: Resurrection (1997)",
+                    Rola = "Matka i królowa ksenomorfów",
+                    Aktor = "Efekty praktyczne i animatronics",
+                    Gatunek = "Obcy (Ksenomorf Królowa)",
+                    RokUrodzenia = "nie dotyczy",
+                    FunkcjaZaloga = "Nie dotyczy — centralna postać hierarchii obcych, odpowiedzialna za składanie jaj.",
+                    Charakterystyka = "Niezwykle inteligentna, agresywna, pełna instynktu macierzyńskiego.",
+                    Los = "Zniszczona przez Ripley w ładowni statku Sulaco, ponownie klonowana w „Resurrection”.",
+                    Ciekawostka = "Do animacji Królowej Obcych użyto modelu o wysokości ponad 4 metrów."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Annalee Call",
+                    Film = "Alien: Resurrection (1997)",
+                    Rola = "Członkini załogi statku Betty",
+                    Aktor = "Winona Ryder",
+                    Gatunek = "Android (model Auton – stworzony przez androidy)",
+                    RokUrodzenia = "2381",
+                    FunkcjaZaloga = "Specjalistka ds. techniki i hakowania systemów wojskowych.",
+                    Charakterystyka = "Empatyczna, emocjonalna, wykazuje moralność bardziej ludzką niż większość ludzi.",
+                    Los = "Przeżywa i opuszcza Ziemię wraz z klonem Ripley.",
+                    Ciekawostka = "Call to pierwszy android w serii, który został stworzony przez inne androidy."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Ripley 8",
+                    Film = "Alien: Resurrection (1997)",
+                    Rola = "Klon Ellen Ripley z DNA królowej obcych",
+                    Aktor = "Sigourney Weaver",
+                    Gatunek = "Hybryda (Człowiek / Obcy)",
+                    RokUrodzenia = "2381",
+                    FunkcjaZaloga = "Pomaga załodze Betty w walce z obcymi na statku USM Auriga.",
+                    Charakterystyka = "Silna fizycznie i emocjonalnie, rozdarta między naturą człowieka i obcego.",
+                    Los = "Przeżywa wydarzenia filmu, ale nie ufa już ani ludziom, ani korporacjom.",
+                    Ciekawostka = "Ma kwaśną krew i zdolności nadludzkie, będąc symbolicznym połączeniem dwóch światów."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "The Engineer",
+                    Film = "Prometheus (2012)",
+                    Rola = "Starożytna istota – stwórca ludzi",
+                    Aktor = "Ian Whyte",
+                    Gatunek = "Inżynier",
+                    RokUrodzenia = "nieznany",
+                    FunkcjaZaloga = "Nie jest członkiem załogi – reprezentuje cywilizację twórców, którzy stworzyli życie na Ziemi.",
+                    Charakterystyka = "Milczący, majestatyczny, potężny. Symbol boskiej pychy.",
+                    Los = "Budzi się z hibernacji i morduje członków misji Prometeusza, po czym ginie.",
+                    Ciekawostka = "Postać Inżyniera łączy mit o stworzeniu człowieka z początkiem gatunku Obcych."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Neomorph",
+                    Film = "Alien: Covenant (2017)",
+                    Rola = "Forma pośrednia między stworzeniem Davida a ksenomorfem",
+                    Aktor = "CGI / efekty komputerowe",
+                    Gatunek = "Obcy (mutant)",
+                    RokUrodzenia = "brak danych",
+                    FunkcjaZaloga = "Nie dotyczy — stworzenie eksperymentalne Davida, symbol błędu ewolucji.",
+                    Charakterystyka = "Nieprzewidywalny, szybki i niestabilny biologicznie.",
+                    Los = "Zabity przez załogę Covenant.",
+                    Ciekawostka = "Neomorphy były inspirowane koncepcją „białego drapieżcy” z natury — połączeniem piękna i grozy."
+                },
+                new PostacAlienModel
+                {
+                    ImieNazwisko = "Daniels Branson",
+                    Film = "Alien: Covenant (2017)",
+                    Rola = "Oficer kolonizacyjny",
+                    Aktor = "Katherine Waterston",
+                    Gatunek = "Człowiek",
+                    RokUrodzenia = "2100",
+                    FunkcjaZaloga = "Projektantka kolonii, kieruje działaniami terraformacyjnymi.",
+                    Charakterystyka = "Pragmatyczna, ale odważna i zdeterminowana.",
+                    Los = "Zostaje uśpiona w kapsule przez Davida, który podszywa się pod androida Waltera.",
+                    Ciekawostka = "Scott chciał, by Daniels była symbolicznym „nowym początkiem” linii bohaterek."
+                }
+            };
+        }
+    }
+}
