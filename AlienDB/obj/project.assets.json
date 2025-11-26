@@ -1731,25 +1731,24 @@
     ]
   },
   "packageFolders": {
-    "/home/joseph/.nuget/packages/": {}
+    "C:\\Users\\User\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/joseph/RiderProjects/AlienDB/AlienDB/AlienDB.csproj",
+      "projectUniqueName": "C:\\Users\\User\\RiderProjects\\AlienDB\\AlienDB\\AlienDB.csproj",
       "projectName": "AlienDB",
-      "projectPath": "/home/joseph/RiderProjects/AlienDB/AlienDB/AlienDB.csproj",
-      "packagesPath": "/home/joseph/.nuget/packages/",
-      "outputPath": "/home/joseph/RiderProjects/AlienDB/AlienDB/obj/",
+      "projectPath": "C:\\Users\\User\\RiderProjects\\AlienDB\\AlienDB\\AlienDB.csproj",
+      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\User\\RiderProjects\\AlienDB\\AlienDB\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/joseph/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
       ],
       "sources": {
-        "/usr/lib/dotnet/library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -1768,7 +1767,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.100"
+      "SdkAnalysisLevel": "9.0.200"
     },
     "frameworks": {
       "net9.0": {
@@ -1815,7 +1814,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.111/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
